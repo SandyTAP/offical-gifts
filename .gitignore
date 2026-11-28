@@ -1,0 +1,9 @@
+# credentials and runtime junk — never commit
+*.session
+*.session-journal
+*.session.qr.png
+*.log
+*.lock
+*.tmp
+.DS_Store
+__pycache__/
